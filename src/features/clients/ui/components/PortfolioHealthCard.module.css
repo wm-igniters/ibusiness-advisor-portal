@@ -1,0 +1,17 @@
+.count { color: var(--text-muted); font-size: 12px; line-height: 17px; }
+.checks { margin: 0; padding: 0; list-style: none; }
+.checks li {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-height: 53px;
+  padding: 7px 0;
+  border-top: 1px solid var(--border);
+}
+.checks div { flex: 1; min-width: 0; }
+.checks strong { display: block; font-size: 12.5px; font-weight: 600; line-height: 19px; }
+.checks div span { display: block; color: var(--text-muted); font-size: 11.5px; line-height: 18px; }
+.checks b { font-size: 12.5px; font-weight: 600; white-space: nowrap; }
+.status { display: grid; place-items: center; flex: none; width: 22px; height: 22px; border-radius: 50%; }
+.ok { background: var(--good-soft); color: #3f9d6d; }
+.review { background: var(--warn-soft); color: var(--warn); }

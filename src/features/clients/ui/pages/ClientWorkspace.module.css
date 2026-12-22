@@ -1,0 +1,12 @@
+.loading { margin: 0; padding: 24px var(--gutter); color: var(--text-muted); }
+.columns {
+  display: grid;
+  grid-template-columns: 280px minmax(0, 1fr);
+  align-items: start;
+  gap: 24px;
+  padding: 24px var(--gutter) 40px;
+}
+.content > main { padding: 0; }
+@media (max-width: 960px) {
+  .columns { grid-template-columns: minmax(0, 1fr); }
+}

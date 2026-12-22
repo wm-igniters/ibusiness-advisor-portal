@@ -1,0 +1,14 @@
+.total { margin: 6px 0 0; font-size: 32px; font-weight: 700; line-height: 46px; }
+.note { margin: 2px 0 14px; color: var(--text-muted); font-size: 11.5px; line-height: 18px; }
+.bar { display: flex; height: 12px; margin-bottom: 10px; background: var(--border); }
+.bar span { flex-basis: 0; }
+.rows { margin: 0; }
+.rows div { display: flex; justify-content: space-between; gap: 12px; line-height: 30.2px; }
+.rows dt { display: flex; align-items: center; gap: 7px; color: var(--text-soft); font-size: 13.5px; }
+.rows dd { margin: 0; font-size: 13.5px; font-weight: 600; }
+.swatch { width: 10px; height: 10px; border-radius: 3px; }
+.investments { background: var(--navy); }
+.pensions { background: #0a7a6c; }
+.cash { background: #c2c2c2; }
+.liabilities { background: #e2e8f0; }
+.protection { border: 1px solid var(--border-strong); }
