@@ -4,10 +4,14 @@
   "version": "0.0.0",
   "type": "module",
   "scripts": {
-    "dev": "vite",
-    "build": "vite build",
+    "dev": "vite --mode dev",
+    "stage": "npm run build:stage && vite preview --mode stage",
+    "prod": "npm run build:prod && vite preview --mode prod",
+    "build": "npm run build:prod",
+    "build:dev": "vite build --mode dev",
+    "build:stage": "vite build --mode stage",
+    "build:prod": "vite build --mode prod",
     "lint": "eslint .",
-    "preview": "vite preview",
     "test": "vitest run"
   },
   "dependencies": {
