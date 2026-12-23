@@ -1,7 +1,10 @@
+// Customization for how developement server runs, how application is built, how modules are resolved and how external api are accessed.
 import { fileURLToPath, URL } from 'node:url'
-import react from '@vitejs/plugin-react'
+import react, {reactCompilerPreset} from '@vitejs/plugin-react'
 import { loadEnv } from 'vite'
 import { defineConfig } from 'vitest/config'
+import babel from '@rolldown/plugin-babel'
+
 
 const root = fileURLToPath(new URL('.', import.meta.url))
 const environments = ['dev', 'stage', 'prod']
@@ -25,7 +28,12 @@ function environmentConfig(mode) {
 
 // https://vite.dev/config/
 export default defineConfig(({ mode }) => ({
-  plugins: [react()],
+  plugins: [
+    react(),
+    babel({
+      presets: [reactCompilerPreset()],
+    })
+  ],
   resolve: {
     alias: { '@': fileURLToPath(new URL('./src', import.meta.url)) },
   },
