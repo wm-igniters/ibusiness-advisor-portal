@@ -1,0 +1,100 @@
+{
+  "title": "Clients",
+  "openClient": "Client ouvert",
+  "closeClient": "Fermer le client",
+  "couldNotOpen": "Impossible d’ouvrir le client",
+  "notFound": "Aucun client avec la référence {{id}}.",
+  "breadcrumb": "Fil d’Ariane",
+  "nextMeetingAt": "Prochain rendez-vous {{when}}",
+  "identity": "Client {{id}} · {{location}} · client depuis {{year}}",
+  "newIllustration": "Nouvelle simulation",
+  "new": "Nouveau",
+  "menu": {
+    "label": "Client",
+    "advisorView": "Vue conseiller",
+    "advisoryAssistant": "Assistant conseil",
+    "summary": "Synthèse client",
+    "salesforce": "Salesforce",
+    "tracking": "Suivi client",
+    "businessManager": "Gestion d’activité",
+    "cycManager": "Gestion CYC",
+    "newIllustration": "Nouvelle simulation",
+    "suitabilityLetter": "Lettre d’adéquation",
+    "sendLetter": "Envoyer une lettre",
+    "recordManagement": "Gestion des dossiers",
+    "contact": "Contact client",
+    "reports": "Rapports client"
+  },
+  "facts": {
+    "assetsUnderAdvice": "Actifs conseillés",
+    "attitudeToRisk": "Profil de risque",
+    "factFind": "Bilan patrimonial",
+    "nextMeeting": "Prochain rendez-vous",
+    "noMeeting": "Aucun prévu"
+  },
+  "tabs": {
+    "overview": "Vue d’ensemble",
+    "illustrations": "Simulations et demandes",
+    "documents": "Documents"
+  },
+  "wealth": {
+    "title": "Patrimoine total",
+    "netOf": "net de {{amount}} de dettes",
+    "investments": "Placements",
+    "pensions": "Retraites",
+    "cash": "Liquidités",
+    "liabilities": "Dettes",
+    "protection": "Couverture prévoyance"
+  },
+  "engagement": {
+    "title": "Engagement · explicable",
+    "attrition": {
+      "low": "Attrition faible",
+      "medium": "Attrition moyenne",
+      "high": "Attrition élevée"
+    },
+    "change": "{{points}} en {{days}} jours",
+    "why": "Pourquoi ce score",
+    "positive": "Positif",
+    "negative": "Négatif"
+  },
+  "health": {
+    "title": "Santé du portefeuille",
+    "toReview": "{{number}} à revoir",
+    "ok": "OK",
+    "review": "À revoir",
+    "drift": {
+      "label": "Écart à la cible",
+      "ok": "Dans la tolérance ({{limit}})",
+      "review": "Hors tolérance ({{limit}})"
+    },
+    "concentration": {
+      "label": "Concentration",
+      "ok": "Plus grande position sous {{limit}}",
+      "review": "Plus grande position à {{limit}} ou plus"
+    },
+    "charges": {
+      "label": "Frais comparés",
+      "ok": "Conformes aux portefeuilles similaires",
+      "review": "Non conformes aux portefeuilles similaires"
+    },
+    "isa": {
+      "label": "Plafond ISA {{taxYear}}",
+      "ok": "Plafond entièrement utilisé",
+      "review": "Le plafond non utilisé expire le 6 avril",
+      "left": "{{amount}} restants"
+    },
+    "factFind": {
+      "label": "Bilan patrimonial",
+      "ok": "À jour",
+      "review": "Mise à jour nécessaire",
+      "thisMonth": "Ce mois-ci"
+    },
+    "esg": {
+      "label": "Préférence ESG",
+      "recorded": "Préférence enregistrée",
+      "notRecorded": "Aucune préférence enregistrée",
+      "none": "Aucune"
+    }
+  }
+}

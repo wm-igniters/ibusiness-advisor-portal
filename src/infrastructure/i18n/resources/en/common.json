@@ -1,0 +1,66 @@
+{
+  "workspace": "Adviser workspace",
+  "search": "Search clients, plans or references",
+  "notifications": "Notifications",
+  "signedInAs": "Signed in as {{user}}",
+  "language": "Language",
+  "loading": "Loading…",
+  "today": "Today",
+  "backToStart": "Back to start",
+  "notBuilt": "This page has not been built yet.",
+  "tryAgain": "Try again",
+  "nav": {
+    "main": "Main",
+    "home": "Home",
+    "clients": "Clients",
+    "clientContact": "Client contact",
+    "businessManager": "Business manager",
+    "adviceSetStatus": "Advice set status",
+    "workflowManager": "Workflow manager",
+    "clientAccess": "Client access",
+    "dashboard": "Dashboard",
+    "advisers": "Advisers",
+    "reports": "Reports"
+  },
+  "pages": {
+    "notFound": {
+      "title": "Page not found",
+      "message": "Check the address, or use the menu above."
+    },
+    "forbidden": {
+      "title": "Access denied",
+      "message": "You do not have permission to see this page."
+    },
+    "unauthorized": {
+      "title": "Your session has ended",
+      "message": "Sign in again to carry on."
+    },
+    "maintenance": {
+      "title": "Down for maintenance",
+      "message": "The portal is being updated. Please try again later."
+    },
+    "error": {
+      "title": "Something went wrong",
+      "message": "The page could not be shown. Try again, or go back to the start."
+    }
+  },
+  "login": {
+    "title": "Sign in",
+    "message": "Sign in to open the adviser portal.",
+    "signIn": "Sign in",
+    "notConnected": "Sign-in is not connected yet."
+  },
+  "errors": {
+    "badRequest": "The request was not valid.",
+    "unauthenticated": "Your session has ended. Sign in again.",
+    "forbidden": "You do not have permission to do this.",
+    "notFound": "We could not find what you asked for.",
+    "conflict": "This was changed by someone else. Reload and try again.",
+    "validation": "Some details are not valid. Check them and try again.",
+    "rateLimited": "Too many requests. Wait a moment and try again.",
+    "server": "The server had a problem. Try again later.",
+    "network": "We could not reach the server. Check your connection.",
+    "cancelled": "The request was cancelled.",
+    "unknown": "Something went wrong. Try again."
+  }
+}

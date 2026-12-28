@@ -9,6 +9,8 @@ const crossFeature = {
   message: 'Import another feature only through its index.js.',
 }
 
+const frameworks = ['react', 'react-*', '@tanstack/*', 'axios', 'i18next']
+
 // The last matching no-restricted-imports block wins for a file, so every
 // layer block repeats the cross-feature rule.
 const layer = (files, group, message) => ({
@@ -38,27 +40,42 @@ export default defineConfig([
   },
   layer(
     ['src/features/*/domain/**'],
-    ['react', 'react-*', '@tanstack/*', '**/application/**', '**/infrastructure/**', '**/ui/**', '@/app/**', '@/shared/**'],
+    [...frameworks, '**/application/**', '**/infrastructure/**', '**/presentation/**', '@/app/**', '@/shared/**'],
     'domain must stay plain JavaScript with no outer layers.',
   ),
   layer(
     ['src/features/*/application/**'],
-    ['react', 'react-*', '@tanstack/*', '**/infrastructure/**', '**/ui/**', '@/app/**', '@/shared/**'],
+    [...frameworks, '**/infrastructure/**', '**/presentation/**', '@/app/**', '@/shared/**'],
     'application may import only domain.',
   ),
   layer(
     ['src/features/*/infrastructure/**'],
-    ['react', 'react-*', '@tanstack/*', '**/ui/**', '@/app/**'],
-    'infrastructure may import only domain, application and shared/lib.',
+    ['react', 'react-*', '@tanstack/*', '**/presentation/**', '@/app/**'],
+    'infrastructure may import only domain, application, security and src/infrastructure.',
   ),
   layer(
-    ['src/features/*/ui/**'],
-    ['**/infrastructure/**', '@/app/**'],
-    'ui reaches infrastructure only through useDependencies().',
+    ['src/features/*/presentation/**'],
+    ['axios', '**/infrastructure/**', '@/app/**'],
+    'presentation reaches infrastructure only through useDependencies().',
+  ),
+  layer(
+    ['src/infrastructure/**', 'src/security/**'],
+    ['@/features/**', '@/app/**', '@/shared/**'],
+    'infrastructure and security must not depend on features, app or shared.',
   ),
   layer(
     ['src/shared/**'],
-    ['@/features/**', '@/app/**'],
-    'shared must not depend on features or app.',
+    ['axios', '@/features/**', '@/app/**', '@/infrastructure/**'],
+    'shared must not depend on features, app or infrastructure.',
   ),
+  {
+    files: ['src/**/*.{js,jsx}'],
+    ignores: ['src/app/config/runtime-config.js'],
+    rules: {
+      'no-restricted-syntax': ['error', {
+        selector: "MemberExpression[object.type='MetaProperty'][property.name='env']",
+        message: 'Read settings from app/config/runtime-config.js.',
+      }],
+    },
+  },
 ])

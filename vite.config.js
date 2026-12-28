@@ -15,13 +15,17 @@ function environmentConfig(mode) {
   if (!environments.includes(mode)) {
     throw new Error(`Unknown environment "${mode}". Use --mode ${environments.join(', ')}, or the npm scripts.`)
   }
-  const port = Number(loadEnv(mode, root, 'APP_').APP_PORT)
+  const { APP_PORT, APP_BFF_TARGET } = loadEnv(mode, root, 'APP_')
+  const port = Number(APP_PORT)
   if (!port) throw new Error(`APP_PORT is missing or invalid in .env.${mode}`)
+
+  // Forwards /bff so that the browser sees one origin, as it will once deployed.
+  const proxy = APP_BFF_TARGET ? { '/bff': { target: APP_BFF_TARGET, changeOrigin: true } } : undefined
 
   return {
     // Without the ignore, building stage or prod reloads the open dev page.
-    server: { port, strictPort: true, watch: { ignored: ['**/dist/**'] } },
-    preview: { port, strictPort: true },
+    server: { port, strictPort: true, proxy, watch: { ignored: ['**/dist/**'] } },
+    preview: { port, strictPort: true, proxy },
     build: { outDir: `dist/${mode}` },
   }
 }
@@ -37,6 +41,6 @@ export default defineConfig(({ mode }) => ({
   resolve: {
     alias: { '@': fileURLToPath(new URL('./src', import.meta.url)) },
   },
-  test: { environment: 'node', include: ['src/**/*.test.js'] },
+  test: { environment: 'node', include: ['tests/**/*.test.{js,jsx}'] },
   ...(mode === 'test' ? {} : environmentConfig(mode)),
 }))

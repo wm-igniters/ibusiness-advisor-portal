@@ -1,0 +1,100 @@
+{
+  "title": "Clients",
+  "openClient": "Open client",
+  "closeClient": "Close client",
+  "couldNotOpen": "Client could not be opened",
+  "notFound": "No client with reference {{id}}.",
+  "breadcrumb": "Breadcrumb",
+  "nextMeetingAt": "Next meeting {{when}}",
+  "identity": "Client {{id}} · {{location}} · client since {{year}}",
+  "newIllustration": "New illustration",
+  "new": "New",
+  "menu": {
+    "label": "Client",
+    "advisorView": "Advisor View",
+    "advisoryAssistant": "Advisory Assistant",
+    "summary": "Client summary",
+    "salesforce": "Salesforce",
+    "tracking": "Client tracking",
+    "businessManager": "Business manager",
+    "cycManager": "CYC manager",
+    "newIllustration": "New illustration",
+    "suitabilityLetter": "Suitability letter",
+    "sendLetter": "Send letter",
+    "recordManagement": "Record management",
+    "contact": "Client contact",
+    "reports": "Client reports"
+  },
+  "facts": {
+    "assetsUnderAdvice": "Assets under advice",
+    "attitudeToRisk": "Attitude to risk",
+    "factFind": "Fact-find",
+    "nextMeeting": "Next meeting",
+    "noMeeting": "None booked"
+  },
+  "tabs": {
+    "overview": "Overview",
+    "illustrations": "Illustrations & applications",
+    "documents": "Documents"
+  },
+  "wealth": {
+    "title": "Total wealth",
+    "netOf": "net of {{amount}} liabilities",
+    "investments": "Investments",
+    "pensions": "Pensions",
+    "cash": "Cash",
+    "liabilities": "Liabilities",
+    "protection": "Protection cover"
+  },
+  "engagement": {
+    "title": "Engagement · explainable",
+    "attrition": {
+      "low": "Attrition low",
+      "medium": "Attrition medium",
+      "high": "Attrition high"
+    },
+    "change": "{{points}} in {{days}} days",
+    "why": "Why this score",
+    "positive": "Positive",
+    "negative": "Negative"
+  },
+  "health": {
+    "title": "Portfolio health check",
+    "toReview": "{{number}} to review",
+    "ok": "OK",
+    "review": "To review",
+    "drift": {
+      "label": "Drift from target",
+      "ok": "Within tolerance ({{limit}})",
+      "review": "Outside tolerance ({{limit}})"
+    },
+    "concentration": {
+      "label": "Concentration",
+      "ok": "Largest holding below {{limit}}",
+      "review": "Largest holding at or above {{limit}}"
+    },
+    "charges": {
+      "label": "Charges vs peers",
+      "ok": "In line with similar portfolios",
+      "review": "Out of line with similar portfolios"
+    },
+    "isa": {
+      "label": "ISA allowance {{taxYear}}",
+      "ok": "Allowance fully used",
+      "review": "Unused allowance resets 6 April",
+      "left": "{{amount}} left"
+    },
+    "factFind": {
+      "label": "Fact-find",
+      "ok": "Up to date",
+      "review": "Update due",
+      "thisMonth": "This month"
+    },
+    "esg": {
+      "label": "ESG preference",
+      "recorded": "Preference recorded",
+      "notRecorded": "No preference recorded",
+      "none": "None"
+    }
+  }
+}

@@ -1,0 +1,100 @@
+{
+  "title": "Kunden",
+  "openClient": "Geöffneter Kunde",
+  "closeClient": "Kunde schließen",
+  "couldNotOpen": "Kunde konnte nicht geöffnet werden",
+  "notFound": "Kein Kunde mit der Referenz {{id}}.",
+  "breadcrumb": "Brotkrümelnavigation",
+  "nextMeetingAt": "Nächster Termin {{when}}",
+  "identity": "Kunde {{id}} · {{location}} · Kunde seit {{year}}",
+  "newIllustration": "Neue Berechnung",
+  "new": "Neu",
+  "menu": {
+    "label": "Kunde",
+    "advisorView": "Berateransicht",
+    "advisoryAssistant": "Beratungsassistent",
+    "summary": "Kundenübersicht",
+    "salesforce": "Salesforce",
+    "tracking": "Kundenverfolgung",
+    "businessManager": "Geschäftsverwaltung",
+    "cycManager": "CYC-Verwaltung",
+    "newIllustration": "Neue Berechnung",
+    "suitabilityLetter": "Eignungsschreiben",
+    "sendLetter": "Brief senden",
+    "recordManagement": "Aktenverwaltung",
+    "contact": "Kundenkontakt",
+    "reports": "Kundenberichte"
+  },
+  "facts": {
+    "assetsUnderAdvice": "Betreutes Vermögen",
+    "attitudeToRisk": "Risikoprofil",
+    "factFind": "Bestandsaufnahme",
+    "nextMeeting": "Nächster Termin",
+    "noMeeting": "Keiner geplant"
+  },
+  "tabs": {
+    "overview": "Überblick",
+    "illustrations": "Berechnungen und Anträge",
+    "documents": "Dokumente"
+  },
+  "wealth": {
+    "title": "Gesamtvermögen",
+    "netOf": "abzüglich {{amount}} Verbindlichkeiten",
+    "investments": "Anlagen",
+    "pensions": "Renten",
+    "cash": "Bargeld",
+    "liabilities": "Verbindlichkeiten",
+    "protection": "Absicherung"
+  },
+  "engagement": {
+    "title": "Engagement · erklärbar",
+    "attrition": {
+      "low": "Abwanderung gering",
+      "medium": "Abwanderung mittel",
+      "high": "Abwanderung hoch"
+    },
+    "change": "{{points}} in {{days}} Tagen",
+    "why": "Warum dieser Wert",
+    "positive": "Positiv",
+    "negative": "Negativ"
+  },
+  "health": {
+    "title": "Portfolio-Check",
+    "toReview": "{{number}} zu prüfen",
+    "ok": "OK",
+    "review": "Zu prüfen",
+    "drift": {
+      "label": "Zielabweichung",
+      "ok": "Innerhalb der Toleranz ({{limit}})",
+      "review": "Außerhalb der Toleranz ({{limit}})"
+    },
+    "concentration": {
+      "label": "Konzentration",
+      "ok": "Größte Position unter {{limit}}",
+      "review": "Größte Position bei {{limit}} oder mehr"
+    },
+    "charges": {
+      "label": "Kosten im Vergleich",
+      "ok": "Im Rahmen ähnlicher Portfolios",
+      "review": "Außerhalb des Rahmens ähnlicher Portfolios"
+    },
+    "isa": {
+      "label": "ISA-Freibetrag {{taxYear}}",
+      "ok": "Freibetrag ausgeschöpft",
+      "review": "Ungenutzter Freibetrag verfällt am 6. April",
+      "left": "{{amount}} übrig"
+    },
+    "factFind": {
+      "label": "Bestandsaufnahme",
+      "ok": "Aktuell",
+      "review": "Aktualisierung fällig",
+      "thisMonth": "Diesen Monat"
+    },
+    "esg": {
+      "label": "ESG-Präferenz",
+      "recorded": "Präferenz erfasst",
+      "notRecorded": "Keine Präferenz erfasst",
+      "none": "Keine"
+    }
+  }
+}

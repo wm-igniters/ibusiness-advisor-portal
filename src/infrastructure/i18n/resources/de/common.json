@@ -1,0 +1,66 @@
+{
+  "workspace": "Beraterbereich",
+  "search": "Kunden, Verträge oder Referenzen suchen",
+  "notifications": "Benachrichtigungen",
+  "signedInAs": "Angemeldet als {{user}}",
+  "language": "Sprache",
+  "loading": "Wird geladen…",
+  "today": "Heute",
+  "backToStart": "Zur Startseite",
+  "notBuilt": "Diese Seite ist noch nicht verfügbar.",
+  "tryAgain": "Erneut versuchen",
+  "nav": {
+    "main": "Hauptmenü",
+    "home": "Start",
+    "clients": "Kunden",
+    "clientContact": "Kundenkontakt",
+    "businessManager": "Geschäftsverwaltung",
+    "adviceSetStatus": "Beratungsstatus",
+    "workflowManager": "Aufgabenverwaltung",
+    "clientAccess": "Kundenzugang",
+    "dashboard": "Dashboard",
+    "advisers": "Berater",
+    "reports": "Berichte"
+  },
+  "pages": {
+    "notFound": {
+      "title": "Seite nicht gefunden",
+      "message": "Prüfen Sie die Adresse oder nutzen Sie das Menü oben."
+    },
+    "forbidden": {
+      "title": "Zugriff verweigert",
+      "message": "Sie haben keine Berechtigung für diese Seite."
+    },
+    "unauthorized": {
+      "title": "Ihre Sitzung ist abgelaufen",
+      "message": "Melden Sie sich erneut an, um fortzufahren."
+    },
+    "maintenance": {
+      "title": "Wartungsarbeiten",
+      "message": "Das Portal wird aktualisiert. Bitte versuchen Sie es später erneut."
+    },
+    "error": {
+      "title": "Etwas ist schiefgelaufen",
+      "message": "Die Seite konnte nicht angezeigt werden. Versuchen Sie es erneut oder gehen Sie zur Startseite."
+    }
+  },
+  "login": {
+    "title": "Anmelden",
+    "message": "Melden Sie sich an, um das Beraterportal zu öffnen.",
+    "signIn": "Anmelden",
+    "notConnected": "Die Anmeldung ist noch nicht verfügbar."
+  },
+  "errors": {
+    "badRequest": "Die Anfrage war ungültig.",
+    "unauthenticated": "Ihre Sitzung ist abgelaufen. Melden Sie sich erneut an.",
+    "forbidden": "Sie haben dafür keine Berechtigung.",
+    "notFound": "Das Gesuchte wurde nicht gefunden.",
+    "conflict": "Jemand anderes hat diese Daten geändert. Laden Sie neu und versuchen Sie es erneut.",
+    "validation": "Einige Angaben sind ungültig. Prüfen Sie sie und versuchen Sie es erneut.",
+    "rateLimited": "Zu viele Anfragen. Warten Sie einen Moment und versuchen Sie es erneut.",
+    "server": "Auf dem Server ist ein Problem aufgetreten. Versuchen Sie es später erneut.",
+    "network": "Der Server ist nicht erreichbar. Prüfen Sie Ihre Verbindung.",
+    "cancelled": "Die Anfrage wurde abgebrochen.",
+    "unknown": "Etwas ist schiefgelaufen. Versuchen Sie es erneut."
+  }
+}

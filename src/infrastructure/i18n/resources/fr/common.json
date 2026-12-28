@@ -1,0 +1,66 @@
+{
+  "workspace": "Espace conseiller",
+  "search": "Rechercher clients, contrats ou références",
+  "notifications": "Notifications",
+  "signedInAs": "Connecté en tant que {{user}}",
+  "language": "Langue",
+  "loading": "Chargement…",
+  "today": "Aujourd’hui",
+  "backToStart": "Retour à l’accueil",
+  "notBuilt": "Cette page n’est pas encore disponible.",
+  "tryAgain": "Réessayer",
+  "nav": {
+    "main": "Principal",
+    "home": "Accueil",
+    "clients": "Clients",
+    "clientContact": "Contact client",
+    "businessManager": "Gestion d’activité",
+    "adviceSetStatus": "Statut des conseils",
+    "workflowManager": "Gestion des tâches",
+    "clientAccess": "Accès client",
+    "dashboard": "Tableau de bord",
+    "advisers": "Conseillers",
+    "reports": "Rapports"
+  },
+  "pages": {
+    "notFound": {
+      "title": "Page introuvable",
+      "message": "Vérifiez l’adresse ou utilisez le menu ci-dessus."
+    },
+    "forbidden": {
+      "title": "Accès refusé",
+      "message": "Vous n’avez pas l’autorisation de voir cette page."
+    },
+    "unauthorized": {
+      "title": "Votre session a expiré",
+      "message": "Reconnectez-vous pour continuer."
+    },
+    "maintenance": {
+      "title": "Maintenance en cours",
+      "message": "Le portail est en cours de mise à jour. Réessayez plus tard."
+    },
+    "error": {
+      "title": "Une erreur est survenue",
+      "message": "La page n’a pas pu s’afficher. Réessayez ou revenez à l’accueil."
+    }
+  },
+  "login": {
+    "title": "Connexion",
+    "message": "Connectez-vous pour ouvrir le portail conseiller.",
+    "signIn": "Se connecter",
+    "notConnected": "La connexion n’est pas encore disponible."
+  },
+  "errors": {
+    "badRequest": "La demande n’est pas valide.",
+    "unauthenticated": "Votre session a expiré. Reconnectez-vous.",
+    "forbidden": "Vous n’avez pas l’autorisation de faire cela.",
+    "notFound": "Nous n’avons pas trouvé l’élément demandé.",
+    "conflict": "Un autre utilisateur a modifié ces données. Rechargez et réessayez.",
+    "validation": "Certaines informations ne sont pas valides. Vérifiez-les et réessayez.",
+    "rateLimited": "Trop de demandes. Patientez un instant et réessayez.",
+    "server": "Le serveur a rencontré un problème. Réessayez plus tard.",
+    "network": "Impossible de joindre le serveur. Vérifiez votre connexion.",
+    "cancelled": "La demande a été annulée.",
+    "unknown": "Une erreur est survenue. Réessayez."
+  }
+}

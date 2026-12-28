@@ -1,0 +1,17 @@
+export const ROUTES = Object.freeze({
+  HOME: '/',
+  LOGIN: '/login',
+  UNAUTHORIZED: '/unauthorized',
+  FORBIDDEN: '/forbidden',
+  MAINTENANCE: '/maintenance',
+  DASHBOARD: '/dashboard',
+  CUSTOMERS: '/customers',
+  APPLICATIONS: '/applications',
+  ADVISERS: '/advisers',
+  REPORTS: '/reports',
+  CLIENT_CONTACT: '/client-contact',
+  BUSINESS_MANAGER: '/business-manager',
+  ADVICE_SET_STATUS: '/advice-set-status',
+  WORKFLOW_MANAGER: '/workflow-manager',
+  CLIENT_ACCESS: '/client-access',
+})
